@@ -36,7 +36,8 @@ let genres = [
   "Pop",
   "R&B",
   "Hip Hop",
-  "Electronic", // Add music genres here as strings
+  "Electronic",
+  // Add music genres here as strings
   // Example: "Rock", "Pop", "Jazz"
 ];
 
